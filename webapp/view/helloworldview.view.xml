@@ -1,0 +1,7 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" controllerName="s4e.test.helloworldproject.controller.helloworldview">
+    <Page id="page" title="{i18n>title}">
+    <content>
+        <Button xmlns="sap.m" text="Hello World" id="button0"/>
+    </content>
+    </Page>
+</mvc:View>
